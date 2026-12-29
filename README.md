@@ -34,6 +34,7 @@ This list includes resources in multiple languages. There is a badge at each ent
 * [Digital Resilience Index](https://digitalresilienceinitiative.org/en) - Framework for measuring technical dependence of an organization ![][en] ![][fr]
 * [The Software Sovereignty Scale](https://dri.es/the-software-sovereignty-scale) - Scale for control about software based on licenses ![][en]
 * [Viewfinder Assessment Tools](https://www.chrisj.co.uk/viewfinder/) - Digital sovereignty assessment framework as online tool ([source code](https://github.com/redhat-cop/viewfinder)) ![][en]
+* [Altworthy](https://altworthy.com/) - Compares software alternatives by ownership, licensing and self-hosting options, with dated sources for individual claims ![][en]
 
 ## Strategies
 
